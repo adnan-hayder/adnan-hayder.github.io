@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Adnan Hayder — Small-Business Websites for $149</title>
+<meta name="description" content="A clean, mobile-friendly website for your small business. Up to 5 pages for $149 one-time — $75 to start, $74 on delivery.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f7f5; --surface:#ffffff; --surface2:#eaf1ec; --ink:#12211b; --muted:#4c5f56;
+  --line:#d8e2db; --accent:#0e7c66; --accent-ink:#ffffff; --accent-soft:#dcf0e8;
+  --amber:#e8a13a; --dark:#0d1f18; --dark-ink:#eef6f1; --dark-muted:#a9c4b6;
+  --shadow:0 24px 60px rgba(13,31,24,.14); --radius:20px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0c1712;--surface:#13241c;--surface2:#182d23;--ink:#edf5f0;--muted:#a9c0b3;--line:#274034;
+  --accent:#2fbd97;--accent-ink:#06231a;--accent-soft:#173a2d;--shadow:0 24px 60px rgba(0,0,0,.45)}
+}
+*{box-sizing:border-box}
+img{max-width:100%}
+.grid>*,.steps>*,.two>*,.price-card>*{min-width:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;line-height:1.55;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+h1,h2,h3{font-family:"Bricolage Grotesque","Public Sans",sans-serif;line-height:1.05;margin:0;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+button{font:inherit;cursor:pointer;min-height:44px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;gap:18px;padding:12px 20px;max-width:1120px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700}
+.brand .mark{width:38px;height:38px;border-radius:11px;background:var(--accent);color:var(--accent-ink);
+  display:grid;place-items:center;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:17px;flex:none}
+.brand small{display:block;font-weight:500;color:var(--muted);font-size:12px;line-height:1.2}
+.nav-links{margin-left:auto;display:flex;gap:4px;align-items:center}
+.nav-links a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:10px;color:var(--muted)}
+.nav-links a:hover{color:var(--ink);background:var(--surface2)}
+.nav .cta{background:var(--accent);color:var(--accent-ink)!important;padding:11px 16px;border-radius:12px}
+@media(max-width:720px){.nav-links a:not(.cta){display:none}.brand small{display:none}}
+
+/* hero */
+.hero{padding-top:56px;padding-bottom:40px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:44px;align-items:center}
+.hero-grid>*{min-width:0}
+@media(max-width:880px){.hero-grid{grid-template-columns:minmax(0,1fr);gap:32px}.hero{padding-top:36px;padding-bottom:28px}}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--accent-soft);color:var(--accent);
+  font-weight:700;font-size:13.5px;padding:7px 13px;border-radius:999px;margin-bottom:18px}
+@media(prefers-color-scheme:dark){.eyebrow{color:#7fe3c4}}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--amber)}
+h1{font-size:clamp(38px,5.6vw,62px);font-weight:800}
+h1 .hl{color:var(--accent)}
+.lede{margin-top:18px;font-size:18.5px;color:var(--muted);max-width:34em}
+.lede strong{color:var(--ink)}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:700;
+  padding:14px 22px;border-radius:14px;border:1.5px solid transparent;font-size:16px;min-height:48px}
+.btn-primary{background:var(--accent);color:var(--accent-ink)}
+.btn-primary:hover{filter:brightness(1.07)}
+.btn-ghost{border-color:var(--line);background:var(--surface);color:var(--ink)}
+.trust{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;color:var(--muted);font-size:15px;font-weight:600}
+.trust span{display:inline-flex;gap:7px;align-items:center}
+.trust svg{color:var(--accent);flex:none}
+
+/* sample preview */
+.preview{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.browser-bar{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.browser-bar i{width:11px;height:11px;border-radius:50%;background:var(--line);display:block}
+.browser-bar i:first-child{background:#e0655a}.browser-bar i:nth-child(2){background:var(--amber)}.browser-bar i:nth-child(3){background:#3fae7a}
+.url{margin-left:8px;background:var(--surface2);color:var(--muted);font-size:13px;font-weight:600;
+  padding:6px 12px;border-radius:8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sample-tag{margin-left:auto;flex:none;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+  color:#8a5a10;background:#fbeed3;padding:5px 9px;border-radius:999px}
+@media(prefers-color-scheme:dark){.sample-tag{background:#3d2f12;color:#f2c877}}
+.mock{position:relative}
+.mock img{width:100%;height:300px;object-fit:cover;display:block}
+@media(max-width:520px){.mock img{height:230px}}
+.mock-overlay{position:absolute;inset:auto 0 0 0;padding:52px 22px 18px;color:#fff;
+  background:linear-gradient(transparent,rgba(5,18,13,.82))}
+.mock-overlay .biz{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:28px;line-height:1.1}
+.mock-overlay .tag{font-size:15px;opacity:.92;margin-top:4px}
+.mock-actions{display:flex;gap:9px;margin-top:14px;flex-wrap:wrap}
+.mock-actions span{font-weight:700;font-size:14px;padding:10px 16px;border-radius:11px;background:#fff;color:#10231b}
+.mock-actions span.alt{background:rgba(255,255,255,.18);color:#fff;border:1px solid rgba(255,255,255,.55)}
+.mock-meta{display:flex;flex-wrap:wrap;gap:6px 18px;padding:14px 20px;font-size:14px;color:var(--muted);font-weight:600}
+.mock-meta b{color:var(--ink)}
+.tabs{display:flex;gap:8px;padding:0 20px 18px;flex-wrap:wrap}
+.tab{border:1.5px solid var(--line);background:var(--surface);color:var(--muted);font-weight:700;
+  padding:10px 16px;border-radius:999px;font-size:15px}
+.tab[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.preview-note{font-size:13.5px;color:var(--muted);margin-top:12px;text-align:center}
+
+/* strip */
+.strip{background:var(--dark);color:var(--dark-ink);margin-top:44px}
+.strip-in{display:flex;flex-wrap:wrap;gap:10px 34px;justify-content:center;padding:20px;text-align:center;font-weight:600}
+.strip span{color:var(--dark-muted)} .strip b{color:var(--dark-ink)}
+
+/* sections */
+section{padding-top:64px;padding-bottom:8px}
+.sec-head{max-width:640px;margin-bottom:30px}
+.sec-head h2{font-size:clamp(29px,4vw,40px);font-weight:800}
+.sec-head p{color:var(--muted);margin-top:10px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:880px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.card .icon{width:46px;height:46px;border-radius:13px;background:var(--accent-soft);color:var(--accent);
+  display:grid;place-items:center;margin-bottom:15px}
+@media(prefers-color-scheme:dark){.card .icon{color:#7fe3c4}}
+.card h3{font-size:19px;margin-bottom:7px}
+.card p{color:var(--muted);font-size:15.5px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:step}
+@media(max-width:880px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.step{padding:24px;border-radius:var(--radius);background:var(--surface2)}
+.step .n{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:15px;color:var(--accent);
+  width:34px;height:34px;border:2px solid var(--accent);border-radius:50%;display:grid;place-items:center;margin-bottom:14px}
+.step h3{font-size:18px;margin-bottom:6px}
+.step p{color:var(--muted);font-size:15px}
+
+/* pricing */
+.price-card{background:var(--dark);color:var(--dark-ink);border-radius:26px;padding:clamp(26px,5vw,48px);
+  display:grid;grid-template-columns:1fr 1fr;gap:36px;box-shadow:var(--shadow)}
+@media(max-width:800px){.price-card{grid-template-columns:1fr;gap:26px}}
+.price-card h2{font-size:clamp(29px,4vw,38px);font-weight:800}
+.price-big{font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(64px,9vw,92px);font-weight:800;line-height:1;margin:14px 0 4px}
+.price-big small{font-size:20px;font-weight:600;color:var(--dark-muted)}
+.split{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+.split div{flex:1;min-width:140px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  border-radius:16px;padding:16px}
+.split b{font-family:"Bricolage Grotesque",sans-serif;font-size:30px;display:block;line-height:1.1}
+.split span{color:var(--dark-muted);font-size:14.5px;font-weight:600}
+.no-upfront{margin-top:18px;font-weight:700;color:#8fe6c8}
+.price-list{list-style:none;margin:0;padding:0;display:grid;gap:13px;align-content:center;font-size:16.5px}
+.price-list li{display:flex;gap:11px;align-items:flex-start}
+.price-list svg{flex:none;margin-top:3px;color:#2fbd97}
+.price-note{margin-top:16px;color:var(--dark-muted);font-size:14.5px}
+
+/* need / faq */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+@media(max-width:800px){.two{grid-template-columns:1fr}}
+.check-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.check-list li{display:flex;gap:11px;align-items:flex-start;font-size:16px}
+.check-list svg{flex:none;margin-top:3px;color:var(--accent)}
+.check-list small{display:block;color:var(--muted);font-size:14px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:4px 20px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:700;font-size:16.5px;padding:15px 0;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;color:var(--accent);font-weight:600;flex:none}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);padding:0 0 17px;font-size:15.5px}
+
+/* final */
+.final{margin:64px 0 0;background:var(--accent-soft);border-radius:26px;padding:clamp(28px,5vw,48px);text-align:center}
+.final h2{font-size:clamp(28px,4.4vw,40px);font-weight:800;max-width:18em;margin:0 auto}
+.final p{color:var(--muted);margin:14px auto 0;max-width:36em;font-size:17px}
+.final .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.copy-msg{font-size:14.5px;font-weight:700;color:var(--accent);min-height:22px;margin-top:12px}
+footer{padding:40px 0 48px;color:var(--muted);font-size:14.5px}
+.foot-in{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;border-top:1px solid var(--line);padding-top:22px}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="Adnan Hayder — home">
+      <span class="mark" aria-hidden="true">A</span>
+      <span>Adnan Hayder<small>Websites for small businesses</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Page sections">
+      <a href="#samples">Samples</a>
+      <a href="#included">What's included</a>
+      <a href="#process">How it works</a>
+      <a href="#faq">FAQ</a>
+      <a class="cta" href="#price">$149 package</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span> Launch price — now taking new projects</span>
+        <h1>A clean website for your business, <span class="hl">without the agency price.</span></h1>
+        <p class="lede">I'm <strong>Adnan Hayder</strong>. I build simple, mobile-friendly websites for small local businesses — up to 5 pages, with call &amp; WhatsApp buttons, your Google Map, hours, and basic copywriting included. <strong>$149 one-time.</strong></p>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#samples">See sample designs</a>
+          <a class="btn btn-ghost" href="#price">What's included for $149</a>
+        </div>
+        <div class="trust">
+          <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>$75 to start, $74 on delivery</span>
+          <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Ready in 3–5 days</span>
+          <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>2 revision rounds included</span>
+        </div>
+      </div>
+
+      <div id="samples">
+        <div class="preview" aria-label="Sample website preview">
+          <div class="browser-bar" aria-hidden="true">
+            <i></i><i></i><i></i>
+            <span class="url" id="mockUrl">your-salon.com</span>
+            <span class="sample-tag">Sample concept</span>
+          </div>
+          <div class="mock">
+            <img id="mockImg" src="assets/salon.jpg" alt="Sample homepage design for a hair salon, showing a modern salon interior">
+            <div class="mock-overlay">
+              <div class="biz" id="mockBiz">Willow &amp; Co. Salon</div>
+              <div class="tag" id="mockTag">Cuts, colour &amp; styling — book in one tap.</div>
+              <div class="mock-actions"><span id="mockCta1">Call to book</span><span class="alt" id="mockCta2">WhatsApp us</span></div>
+            </div>
+          </div>
+          <div class="mock-meta" id="mockMeta">
+            <span><b>Services</b> · Cuts · Colour · Styling</span>
+            <span><b>Hours</b> · Tue–Sat</span>
+            <span><b>Find us</b> · Map &amp; directions</span>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Choose a sample design">
+            <button class="tab" role="tab" aria-selected="true" data-sample="salon">Hair salon</button>
+            <button class="tab" role="tab" aria-selected="false" data-sample="bakery">Bakery &amp; café</button>
+            <button class="tab" role="tab" aria-selected="false" data-sample="auto">Auto repair</button>
+          </div>
+        </div>
+        <p class="preview-note">Sample concepts to show the style — your site is built around your real business, photos, and services.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="strip">
+    <div class="strip-in wrap">
+      <span>Made for <b>salons</b></span><span><b>bakeries &amp; cafés</b></span><span><b>auto shops</b></span>
+      <span><b>home services</b></span><span>and other <b>owner-run local businesses</b></span>
+    </div>
+  </div>
+
+  <section class="wrap" id="included">
+    <div class="sec-head">
+      <h2>Everything a local customer needs to choose you</h2>
+      <p>Most people check your hours, services, and location on their phone before they ever call. Your website makes all of that effortless.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 18h.01"/></svg></div>
+        <h3>Mobile-friendly, up to 5 pages</h3>
+        <p>Home, services, about, gallery, and contact — fast and easy to read on any phone, where most customers will find you.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+        <h3>Call, WhatsApp &amp; order buttons</h3>
+        <p>One-tap buttons so a visitor can call you, message you on WhatsApp, or place an order without hunting for your number.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <h3>Google Map &amp; opening hours</h3>
+        <p>Your location, directions, and hours front and centre — the two things local customers look for first.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
+        <h3>Basic copywriting included</h3>
+        <p>Don't know what to write? I'll draft clear, honest wording for your pages from the details you share. You approve everything.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg></div>
+        <h3>2 revision rounds</h3>
+        <p>See the preview, tell me what to change — colours, wording, photos — and I'll refine it. Two full rounds are included.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+        <h3>Delivered in 3–5 days</h3>
+        <p>Once your content is confirmed, your site is ready within 3–5 days. No months-long agency timeline.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="process">
+    <div class="sec-head">
+      <h2>How it works</h2>
+      <p>Simple and low-risk. You never pay everything upfront.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>We confirm the details</h3><p>You share your business name, services, hours, phone, and any photos you like. I confirm everything back to you.</p></div>
+      <div class="step"><div class="n">2</div><h3>$75 advance to start</h3><p>Half now, half later. I build your website and send you a preview link to look over.</p></div>
+      <div class="step"><div class="n">3</div><h3>You review &amp; revise</h3><p>Ask for changes — two revision rounds are included so it feels like <em>your</em> business.</p></div>
+      <div class="step"><div class="n">4</div><h3>$74 on delivery</h3><p>We connect your domain, go live, and you pay the remaining $74. The site is yours.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap" id="price">
+    <div class="price-card">
+      <div>
+        <h2>One simple launch price</h2>
+        <div class="price-big">$149 <small>one-time</small></div>
+        <p style="color:var(--dark-muted)">No monthly fee to me. No surprise add-ons.</p>
+        <div class="split">
+          <div><b>$75</b><span>advance to start</span></div>
+          <div><b>$74</b><span>on delivery, when it's live</span></div>
+        </div>
+        <p class="no-upfront">You never pay 100% upfront.</p>
+      </div>
+      <div>
+        <ul class="price-list">
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Up to 5 pages, mobile-friendly design</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Call / WhatsApp / order buttons</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Google Map, hours &amp; contact details</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Basic copywriting for your pages</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>2 revision rounds, delivered in 3–5 days</li>
+        </ul>
+        <p class="price-note">Your domain and hosting stay in <strong>your name</strong> and are paid by you directly to the provider (usually a small yearly cost) — so you always own your website address.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="two">
+      <div class="card" style="padding:28px">
+        <h2 style="font-size:26px;font-weight:800;margin-bottom:8px">What I'll need from you</h2>
+        <p style="color:var(--muted);margin-bottom:20px">That's it — I'll handle the rest, including the wording.</p>
+        <ul class="check-list">
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Business name &amp; what you offer<small>Your services or menu, in your own words</small></span></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Phone / WhatsApp number &amp; hours<small>So customers can reach you in one tap</small></span></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>A few photos, if you have them<small>Phone photos of your shop or work are perfect</small></span></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Your preferred domain name<small>e.g. yourbusiness.com — registered in your name</small></span></li>
+        </ul>
+      </div>
+
+      <div id="faq">
+        <h2 style="font-size:26px;font-weight:800;margin-bottom:18px;padding-left:2px">Common questions</h2>
+        <details>
+          <summary>Why is it only $149?</summary>
+          <p>This is my launch price while I build up my portfolio. You get a complete small-business website; I get a happy client and a site I can show. The price will go up later — the $149 is locked in once we start.</p>
+        </details>
+        <details>
+          <summary>What if I don't like the design?</summary>
+          <p>You see a preview before paying the second half, and two revision rounds are included. Tell me what feels off — colours, layout, wording, photos — and I'll adjust it.</p>
+        </details>
+        <details>
+          <summary>Who owns the website and domain?</summary>
+          <p>You do. Your domain and hosting are registered in your name and paid by you directly, so your website address always belongs to your business.</p>
+        </details>
+        <details>
+          <summary>How long does it take?</summary>
+          <p>3–5 days after your content is confirmed. The faster you can share your details and photos, the faster we go live.</p>
+        </details>
+        <details>
+          <summary>Can I add more later?</summary>
+          <p>Yes. Extra pages, a logo, online booking setup, or a monthly care plan can be added after your site is live — only if you want them.</p>
+        </details>
+      </div>
+    </div>
+
+    <div class="final">
+      <h2>Want a website like these for your business?</h2>
+      <p>Just reply to my email and say you're interested. I'll confirm your details, and we can start with the $75 advance — the remaining $74 is only due when your site is delivered.</p>
+      <div class="row">
+        <button class="btn btn-primary" id="copyBtn" type="button">Copy a reply to send me</button>
+        <a class="btn btn-ghost" href="#samples">Look at the samples again</a>
+      </div>
+      <p class="copy-msg" id="copyMsg" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <span><strong style="color:var(--ink)">Adnan Hayder</strong> · Multan</span>
+    <span>Sample designs above are concepts, not real clients.</span>
+    <span>$149 launch price · $75 to start · $74 on delivery</span>
+  </div>
+</footer>
+
+<script>
+var samples = {
+  salon: {
+    url: "your-salon.com",
+    img: "assets/salon.jpg",
+    alt: "Sample homepage design for a hair salon, showing a modern salon interior",
+    biz: "Willow & Co. Salon",
+    tag: "Cuts, colour & styling — book in one tap.",
+    cta1: "Call to book", cta2: "WhatsApp us",
+    meta: "<span><b>Services</b> · Cuts · Colour · Styling</span><span><b>Hours</b> · Tue–Sat</span><span><b>Find us</b> · Map &amp; directions</span>"
+  },
+  bakery: {
+    url: "your-bakery.com",
+    img: "assets/bakery.webp",
+    alt: "Sample homepage design for a bakery and café, showing a pastry display counter",
+    biz: "Golden Crust Bakery",
+    tag: "Fresh bread & pastries, baked every morning.",
+    cta1: "Order ahead", cta2: "See today's menu",
+    meta: "<span><b>Menu</b> · Breads · Pastries · Cakes</span><span><b>Hours</b> · Open daily from 7am</span><span><b>Find us</b> · Map &amp; directions</span>"
+  },
+  auto: {
+    url: "your-autoshop.com",
+    img: "assets/auto.jpg",
+    alt: "Sample homepage design for an auto repair shop, showing a mechanic working under a car on a lift",
+    biz: "Riverside Auto Repair",
+    tag: "Honest repairs, clear prices, same-week slots.",
+    cta1: "Call the shop", cta2: "WhatsApp a photo",
+    meta: "<span><b>Services</b> · Brakes · Diagnostics · Servicing</span><span><b>Hours</b> · Mon–Sat</span><span><b>Find us</b> · Map &amp; directions</span>"
+  }
+};
+var tabs = document.querySelectorAll(".tab");
+tabs.forEach(function (tab) {
+  tab.addEventListener("click", function () {
+    var s = samples[tab.getAttribute("data-sample")];
+    if (!s) return;
+    tabs.forEach(function (t) { t.setAttribute("aria-selected", t === tab ? "true" : "false"); });
+    document.getElementById("mockUrl").textContent = s.url;
+    var img = document.getElementById("mockImg");
+    img.src = s.img; img.alt = s.alt;
+    document.getElementById("mockBiz").textContent = s.biz;
+    document.getElementById("mockTag").textContent = s.tag;
+    document.getElementById("mockCta1").textContent = s.cta1;
+    document.getElementById("mockCta2").textContent = s.cta2;
+    document.getElementById("mockMeta").innerHTML = s.meta;
+  });
+});
+Object.keys(samples).forEach(function (k) { var i = new Image(); i.src = samples[k].img; });
+
+document.getElementById("copyBtn").addEventListener("click", function () {
+  var text = "Hi Adnan, I'm interested in the $149 website for my business. Please send me the next steps.";
+  var msg = document.getElementById("copyMsg");
+  function done() { msg.textContent = "Copied — paste it into your reply to my email."; }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(done, function () { msg.textContent = text; });
+  } else {
+    msg.textContent = text;
+  }
+});
+</script>
+</body>
+</html>
